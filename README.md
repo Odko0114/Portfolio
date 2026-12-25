@@ -1,4 +1,6 @@
-# Hi, I'm Odko (Odgerel Batdelger)
+# Odko's portfolio
+
+Hi, I'm Odko (Odgerel Batdelger).
 
 I'm from Mongolia and study International Business at Seinäjoki University of Applied Sciences in Finland. I graduate in May 2027.
 
