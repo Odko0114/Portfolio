@@ -6,7 +6,7 @@ I build working products with Claude Code: I find the problem, decide what to bu
 
 ## Universo
 
-**[universo-edu.com](https://universo-edu.com)** · live · code is private, happy to show it on a call
+**[universo-edu.com](https://universo-edu.com)** · live · code is private, happy to show.
 
 A free website that helps international students find, compare and plan for universities in Europe. Students pick a field, budget and country, and get a list of universities with a fit score and a plain reason why each one fits.
 
@@ -18,7 +18,7 @@ A free website that helps international students find, compare and plan for univ
 
 ## QuoteBot
 
-**[Live demo](https://quotebot-crp1.onrender.com/demo/kaakelikuu)** · **[Code](https://github.com/Odko0114/chatbot)** · the demo company is made up; type in English, first load can take 30 seconds
+**[Live demo](https://quotebot-crp1.onrender.com/demo/kaakelikuu)** · **[Code](https://github.com/Odko0114/chatbot)** · 
 
 An AI chat for small local businesses. It answers customer questions in Finnish, Swedish or English, using only the company's own prices, and emails the owner when someone wants a quote.
 
@@ -27,8 +27,3 @@ An AI chat for small local businesses. It answers customer questions in Finnish,
 - Installs with one line of code on any website
 - Built with the Claude API and Node.js, with 40 automated tests
 
-I emailed 80 local companies about it and got no replies. What I learned: test if people want it before building the whole thing.
-
-## Contact
-
-Odgerel.Batdelger@seamk.fi
